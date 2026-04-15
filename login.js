@@ -1,1 +1,3 @@
-function login() {}
+function login() {
+  console.log(1);
+}
